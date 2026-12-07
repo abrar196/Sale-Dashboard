@@ -1,0 +1,93 @@
+{
+  "customers": [
+    {
+      "id": "1",
+      "name": "Rahim Ahmed",
+      "email": "rahim@example.com",
+      "phone": "01711111111",
+      "city": "Dhaka",
+      "status": "Active"
+    },
+    {
+      "id": "2",
+      "name": "Karim Hasan",
+      "email": "karim@example.com",
+      "phone": "01822222222",
+      "city": "Chattogram",
+      "status": "Active"
+    },
+    {
+      "id": "3",
+      "name": "Nusrat Jahan",
+      "email": "nusrat@example.com",
+      "phone": "01933333333",
+      "city": "Dhaka",
+      "status": "Inactive"
+    },
+    {
+      "id": "4",
+      "name": "Sadia Islam",
+      "email": "sadia@example.com",
+      "phone": "01644444444",
+      "city": "Sylhet",
+      "status": "Active"
+    }
+  ],
+  "leads": [
+    {
+      "id": "1",
+      "name": "Tanvir Hossain",
+      "source": "Website",
+      "stage": "New",
+      "value": 1200000
+    },
+    {
+      "id": "2",
+      "name": "Mitu Akter",
+      "source": "Facebook",
+      "stage": "Site Visit",
+      "value": 1800000
+    },
+    {
+      "id": "3",
+      "name": "Sabbir Rahman",
+      "source": "Referral",
+      "stage": "Negotiation",
+      "value": 2500000
+    }
+  ],
+  "bookings": [
+    {
+      "id": "1",
+      "customerName": "Rahim Ahmed",
+      "project": "Lake View Apartment",
+      "amount": 8500000,
+      "status": "Confirmed",
+      "date": "2026-11-12"
+    },
+    {
+      "id": "2",
+      "customerName": "Karim Hasan",
+      "project": "Green Heights",
+      "amount": 7200000,
+      "status": "Pending",
+      "date": "2026-11-18"
+    },
+    {
+      "id": "3",
+      "customerName": "Nusrat Jahan",
+      "project": "City Residency",
+      "amount": 9300000,
+      "status": "Confirmed",
+      "date": "2026-11-25"
+    }
+  ],
+  "monthlyRevenue": [
+    { "id": "1", "month": "Jul", "revenue": 18 },
+    { "id": "2", "month": "Aug", "revenue": 25 },
+    { "id": "3", "month": "Sep", "revenue": 22 },
+    { "id": "4", "month": "Oct", "revenue": 34 },
+    { "id": "5", "month": "Nov", "revenue": 42 },
+    { "id": "6", "month": "Dec", "revenue": 49 }
+  ]
+}
