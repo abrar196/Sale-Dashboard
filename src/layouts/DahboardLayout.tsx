@@ -8,9 +8,9 @@ export default function DashboardLayout(){
         <Box>
             <Navbar/>
             <Sidebar/>
-            <Box component="main" className="mask-origin-content"></Box>
+            <Box component="main" className="main-content">
                 <Outlet/>
+            </Box>
         </Box>
     )
 }
-

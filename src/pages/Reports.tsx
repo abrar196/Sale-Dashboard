@@ -7,6 +7,6 @@ import type { monthlyRevenue } from "../models/types";
 export default function Reports() {
   const [revenue, setRevenue] = useState<monthlyRevenue[]>([]);
   const [error, setError] = useState("");
-  useEffect(() => { getDashboard().then(() => setRevenue(revenue)).catch(() => setError("Could not load report data.")); }, []);
+  useEffect(() => { getDashboard().then((data) => setRevenue(data.monthlyRevenue)).catch(() => setError("Could not load report data.")); }, []);
   return <Box><Typography variant="h4"  sx={{ mb: 2 }}>Reports</Typography>{error && <Alert severity="error">{error}</Alert>}<Card><CardContent><Typography variant="h6">Monthly revenue (BDT lakh)</Typography><RevenueChart data={revenue} /></CardContent></Card></Box>;
 }

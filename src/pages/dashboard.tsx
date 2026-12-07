@@ -34,6 +34,7 @@ export default function Dashboard() {
   const [leads, setLeads] = useState<leads[]>([]);
   const [bookings, setBookings] = useState<bookings[]>([]);
   const [revenue, setRevenue] = useState<monthlyRevenue[]>([]);
+  const [customerCount, setCustomerCount] = useState(0);
 
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(true);
@@ -58,6 +59,7 @@ export default function Dashboard() {
         setLeads(data.leads);
         setBookings(data.bookings);
         setRevenue(data.monthlyRevenue);
+        setCustomerCount(data.customers.length);
 
       } catch (err) {
 
@@ -148,8 +150,8 @@ export default function Dashboard() {
         <Grid size={{ xs: 12, sm: 6, lg: 3 }}>
           <StatCard
             title="Customers"
-            value="4"
-            note="Sample customer records"
+            value={String(customerCount)}
+            note="Registered customers"
             icon={<Users size={20} />}
           />
         </Grid>
