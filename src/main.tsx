@@ -13,7 +13,7 @@ const theme=createTheme({
     },
     
       background:{
-        default:"f4f6fb"
+        default:"#f4f6fb"
 
       
     }
